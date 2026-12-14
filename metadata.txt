@@ -1,0 +1,15 @@
+[general]
+name=Mask Region Copier (化铁为金)
+description=Click connected regions in a binary raster mask and copy their polygons into an editable vector layer.
+about=化铁为金 (Mask Region Copier) extracts 4-connected foreground regions under mouse clicks using GDAL polygonize, previews single or multiple selections, then appends them to a target vector layer's edit session. The source raster is never modified. Intended for binary masks where 1 is foreground and 0/NoData is background.
+author=Zhehui.Ye
+version=1.0.0
+qgisMinimumVersion=4.0
+qgisMaximumVersion=4.99
+hasProcessingProvider=no
+supportsQt6=yes
+category=Vector
+tags=raster,mask,polygonize,vector,digitizing,selection
+icon=icon.svg
+experimental=False
+deprecated=False
